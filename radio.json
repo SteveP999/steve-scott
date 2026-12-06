@@ -1,0 +1,13 @@
+{
+  "artist": "Steve Scott",
+  "latestUrl": "latest.json",
+  "featuredTrack": {
+    "title": "",
+    "artist": "Steve Scott",
+    "album": "",
+    "cover": "",
+    "audioSrc": "",
+    "videos": []
+  },
+  "tracks": []
+}
