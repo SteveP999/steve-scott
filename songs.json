@@ -40,13 +40,13 @@
     "albumOrder": 2,
     "albumCover": "",
     "type": "single",
-    "isLatest": true,
+    "isLatest": false,
     "cover": "images/covers/steve-scott-you-don-t-have-to-know-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/3xmkcx7ykxsrq3o7ah1lx/Steve-Scott-You-Dont-Have-to-Know-Humanized-Master.mp3?rlkey=chmbl1rxn3iddgx4g1hiounng&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/3xmkcx7ykxsrq3o7ah1lx/Steve-Scott-You-Dont-Have-to-Know-Humanized-Master.mp3?rlkey=chmbl1rxn3iddgx4g1hiounng&raw=1",
     "videos": [],
     "includeOnRadio": false,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
     "streaming": {
@@ -54,5 +54,26 @@
       "apple": "",
       "youtubeMusic": ""
     }
+  },
+  {
+    "id": "steve-scott-fade-out",
+    "num": "03",
+    "title": "Fade Out",
+    "artist": "Steve Scott",
+    "album": "The Roads I've Taken",
+    "trackNumber": 3,
+    "albumOrder": 3,
+    "albumCover": "",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/steve-scott-fade-out-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/30fq4k7y93257zhnlx2rk/Steve-Scott-Fade-Out-Master.mp3?rlkey=h7as35wh2mcp2ctylujnzcz1c&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/30fq4k7y93257zhnlx2rk/Steve-Scott-Fade-Out-Master.mp3?rlkey=h7as35wh2mcp2ctylujnzcz1c&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
   }
 ]
